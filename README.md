@@ -20,6 +20,7 @@
 | **01 / Python & GUI** | **BMSTU Student Tracker** | SSO + многопоточный парсер Moodle/ЛКС, Desktop GUI (`CustomTkinter`), Telegram-бот, генерация DOCX/PDF по ГОСТ, 60 тестов CI | [Репозиторий →](https://github.com/noban228337-bit/KFMGTU-Student-Tracker) |
 | **02 / Таблицы & Данные** | **PriceFlow Engine** | Очистка и сверка Excel/CSV прайсов, детектор ценовых аномалий, 5-листовые отчёты с живыми формулами + Google Apps Script + ЦБ РФ API | [Репозиторий →](https://github.com/noban228337-bit/priceflow-excel-sheets) |
 | **03 / Веб-разработка** | **МОДУЛЬ // ДОМ** | Интерактивный лендинг и 2D SVG-конструктор (размеры 5–15 м, День/Вечер, смета в PDF, URL-ссылка, 0 зависимостей) | [Живое демо →](https://noban228337-bit.github.io/modul-house-calculator/) · [Код](https://github.com/noban228337-bit/modul-house-calculator) |
+| **04 / Нейросети & AI** | **DocMind RAG** | Корпоративный ИИ-ассистент по документам (Hybrid BM25 + RRF, защита от галлюцинаций, FastAPI REST + Telegram-бот, CI) | [Репозиторий →](https://github.com/noban228337-bit/docmind-rag-bot) |
 | **04 / Нейросети & AI** | **LoraLearn Showcase** | Локальная платформа обучения и автоматической оценки LoRA (SDXL / DiT, ONNX CUDA, матрицы `step × weight`, Web UI) | [Витрина →](https://github.com/noban228337-bit/LoraLearn-Showcase) |
 
 ---
